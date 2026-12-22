@@ -1,0 +1,10 @@
+data/
+runs/
+out/
+__pycache__/
+.pytest_cache/
+*.pt
+*.pre.onnx
+models/*
+!models/yolo_int8.onnx
+demo_out/
